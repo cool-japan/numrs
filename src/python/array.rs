@@ -10,7 +10,7 @@ use pyo3::types::{PyList, PyTuple};
 use scirs2_numpy::{PyArrayDyn, PyReadonlyArrayDyn, PyUntypedArrayMethods};
 
 /// Python wrapper for NumRS2 Array
-#[pyclass(name = "Array")]
+#[pyclass(name = "Array", from_py_object)]
 #[derive(Clone)]
 pub struct PyArray {
     pub(crate) inner: Array<f64>,

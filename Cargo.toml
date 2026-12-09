@@ -105,7 +105,7 @@ bytemuck = { version = "1.25.0", features = ["derive"], optional = true }
 tokio = { version = "1.52.3", features = ["sync", "rt", "net", "io-util", "rt-multi-thread", "macros"], optional = true }
 
 # Optional Python bindings dependencies
-pyo3 = { version = "0.29", features = ["extension-module"], optional = true }
+pyo3 = { version = "0.30", features = ["extension-module"], optional = true }
 scirs2-numpy = { workspace = true, optional = true }
 
 # Optional Apache Arrow dependencies (via SciRS2 workspace)
@@ -158,7 +158,7 @@ uuid = { version = "1.23", features = ["js"] }  # Enable JS random for WASM
 # macOS `-undefined dynamic_lookup` cdylib link argument that pyo3's
 # "extension-module" feature requires. Keep this version in lockstep with the
 # `pyo3` dependency above.
-pyo3-build-config = { version = "0.29", optional = true }
+pyo3-build-config = { version = "0.30", optional = true }
 
 [dev-dependencies]
 criterion = "0.8.2"  # Benchmarking library
@@ -528,14 +528,14 @@ alloca = { path = "patches/alloca" }
 # ===================================================================
 # Using crates.io releases for stable SciRS2 dependencies
 [workspace.dependencies]
-scirs2-core = { version = "0.6.5" }
-scirs2-stats = { version = "0.6.5" }
-scirs2-linalg = { version = "0.6.5" }
-scirs2-ndimage = { version = "0.6.5" }
-scirs2-spatial = { version = "0.6.5" }
-scirs2-special = { version = "0.6.5" }
-scirs2-fft = { version = "0.6.5" }
-scirs2-numpy = { version = "0.6.5" }
+scirs2-core = { version = "0.6.6" }
+scirs2-stats = { version = "0.6.6" }
+scirs2-linalg = { version = "0.6.6" }
+scirs2-ndimage = { version = "0.6.6" }
+scirs2-spatial = { version = "0.6.6" }
+scirs2-special = { version = "0.6.6" }
+scirs2-fft = { version = "0.6.6" }
+scirs2-numpy = { version = "0.6.6" }
 
 # Apache Arrow ecosystem (from SciRS2 workspace)
 arrow = "59.0.0"

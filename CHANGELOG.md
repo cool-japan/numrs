@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [0.4.2] - Unreleased
 
+### Changed
+
+- SciRS2 0.6.6; PyO3 0.30 migration.
+
 ## [0.4.1] - 2026-08-29
 
 This release is a production-hardening pass across the whole crate: a shared compute-dispatch
